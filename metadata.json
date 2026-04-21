@@ -1,0 +1,6 @@
+{
+  "name": "Modern Todo App",
+  "description": "A feature-rich, modern styled Todo App with sorting, categories, filters, and localStorage persistence, ready for CI/CD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
